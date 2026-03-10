@@ -1,0 +1,27 @@
+{
+  "name": "mom-ai-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for MOM AI Season Pass NFT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:fuji": "hardhat run scripts/deploy.ts --network avalancheFuji",
+    "deploy:avalanche": "hardhat run scripts/deploy.ts --network avalanche",
+    "verify:fuji": "hardhat verify --network avalancheFuji",
+    "verify:avalanche": "hardhat verify --network avalanche"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "nft",
+    "avalanche",
+    "solidity",
+    "hardhat"
+  ],
+  "author": "",
+  "license": "MIT"
+}
