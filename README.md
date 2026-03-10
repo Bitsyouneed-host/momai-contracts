@@ -412,12 +412,12 @@ npm test
 
 ## Deployed Contracts (Testnet)
 
-| Contract | Network | Address |
-|----------|---------|---------|
-| MomAISeasonPass | Avalanche Fuji | `0x88a5036f9DCd85bcAC8564CB2Ef4781F8Bb14595` |
-| MomAIToken | Avalanche Fuji | `0x9b1341ce9a841318C9e111aFB73F94ef62Efd783` |
-| MomAIEscrow | Avalanche Fuji | `0x0ff2E031c64731eb94828CFf6F9ecB6d8E901187` |
-| MockUSDT (USDT.BMW) | Avalanche Fuji | `0xb64808c1Aaf5374794aE91C7C6331f48367fec32` |
+| Contract | Network | Address | Verified |
+|----------|---------|---------|----------|
+| MomAISeasonPass | Avalanche Fuji | `0x88a5036f9DCd85bcAC8564CB2Ef4781F8Bb14595` | [View on Snowtrace](https://testnet.snowtrace.io/address/0x88a5036f9DCd85bcAC8564CB2Ef4781F8Bb14595#code) |
+| MomAIToken | Avalanche Fuji | `0x9b1341ce9a841318C9e111aFB73F94ef62Efd783` | [View on Snowtrace](https://testnet.snowtrace.io/address/0x9b1341ce9a841318C9e111aFB73F94ef62Efd783#code) |
+| MomAIEscrow | Avalanche Fuji | `0x0ff2E031c64731eb94828CFf6F9ecB6d8E901187` | [View on Snowtrace](https://testnet.snowtrace.io/address/0x0ff2E031c64731eb94828CFf6F9ecB6d8E901187#code) |
+| MockUSDT (USDT.BMW) | Avalanche Fuji | `0xb64808c1Aaf5374794aE91C7C6331f48367fec32` | [View on Snowtrace](https://testnet.snowtrace.io/address/0xb64808c1Aaf5374794aE91C7C6331f48367fec32#code) |
 
 **External Dependencies:**
 | Contract | Network | Address |
